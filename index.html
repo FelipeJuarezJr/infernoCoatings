@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Inferno Coatings | Custom Fabrication &amp; Powder Coating</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Noto+Sans:wght@300..700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec4913",
+                        "background-light": "#f8f6f6", // This will not be used in dark mode
+                        "background-dark": "#0A1128", // Main background blue
+                        "dark-blue-1": "#070D1F", // Darker blue for some sections/nav
+                        "dark-blue-2": "#1C2E59", // Slightly lighter blue for sections/cards
+                        "dark-blue-3": "#2A3F6D", // Even lighter blue for borders/accents
+                        "light-blue-text": "#A0B0C4", // Complementary light blue text
+                        "lighter-blue-text": "#B0C4DE", // Complementary lighter blue text
+                        "light-gray-text": "gray-300", // Complementary light gray text
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] dark:from-[#1C2E59] dark:via-[#0A1128] dark:to-[#020408] text-slate-900 dark:text-white font-display overflow-x-hidden min-h-screen">
+<nav class="border-b border-solid border-b-dark-blue-3 sticky top-0 z-50 bg-dark-blue-1/95 backdrop-blur-md">
+    <div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1280px] mx-auto">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-8 text-primary">
+                <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_543)">
+                        <path d="M42.1739 20.1739L27.8261 5.82609C29.1366 7.13663 28.3989 10.1876 26.2002 13.7654C24.8538 15.9564 22.9595 18.3449 20.6522 20.6522C18.3449 22.9595 15.9564 24.8538 13.7654 26.2002C10.1876 28.3989 7.13663 29.1366 5.82609 27.8261L20.1739 42.1739C21.4845 43.4845 24.5355 42.7467 28.1133 40.548C30.3042 39.2016 32.6927 37.3073 35 35C37.3073 32.6927 39.2016 30.3042 40.548 28.1133C42.7467 24.5355 43.4845 21.4845 42.1739 20.1739Z" fill="currentColor"></path>
+                        <path clip-rule="evenodd" d="M7.24189 26.4066C7.31369 26.4411 7.64204 26.5637 8.52504 26.3738C9.59462 26.1438 11.0343 25.5311 12.7183 24.4963C14.7583 23.2426 17.0256 21.4503 19.238 19.238C21.4503 17.0256 23.2426 14.7583 24.4963 12.7183C25.5311 11.0343 26.1438 9.59463 26.3738 8.52504C26.5637 7.64204 26.4411 7.31369 26.4066 7.24189C26.345 7.21246 26.143 7.14535 25.6664 7.1918C24.9745 7.25925 23.9954 7.5498 22.7699 8.14278C20.3369 9.32007 17.3369 11.4915 14.4142 14.4142C11.4915 17.3369 9.32007 20.3369 8.14278 22.7699C7.5498 23.9954 7.25925 24.9745 7.1918 25.6664C7.14534 26.143 7.21246 26.345 7.24189 26.4066ZM29.9001 10.7285C29.4519 12.0322 28.7617 13.4172 27.9042 14.8126C26.465 17.1544 24.4686 19.6641 22.0664 22.0664C19.6641 24.4686 17.1544 26.465 14.8126 27.9042C13.4172 28.7617 12.0322 29.4519 10.7285 29.9001L21.5754 40.747C21.6001 40.7606 21.8995 40.931 22.8729 40.7217C23.9424 40.4916 25.3821 39.879 27.0661 38.8441C29.1062 37.5904 31.3734 35.7982 33.5858 33.5858C35.7982 31.3734 37.5904 29.1062 38.8441 27.0661C39.879 25.3821 40.4916 23.9425 40.7216 22.8729C40.931 21.8995 40.7606 21.6001 40.747 21.5754L29.9001 10.7285ZM29.2403 4.41187L43.5881 18.7597C44.9757 20.1473 44.9743 22.1235 44.6322 23.7139C44.2714 25.3919 43.4158 27.2666 42.252 29.1604C40.8128 31.5022 38.8165 34.012 36.4142 36.4142C34.012 38.8165 31.5022 40.8128 29.1604 42.252C27.2666 43.4158 25.3919 44.2714 23.7139 44.6322C22.1235 44.9743 20.1473 44.9757 18.7597 43.5881L4.41187 29.2403C3.29027 28.1187 3.08209 26.5973 3.21067 25.2783C3.34099 23.9415 3.8369 22.4852 4.54214 21.0277C5.96129 18.0948 8.43335 14.7382 11.5858 11.5858C14.7382 8.43335 18.0948 5.9613 21.0277 4.54214C22.4852 3.8369 23.9415 3.34099 25.2783 3.21067C26.5973 3.08209 28.1187 3.29028 29.2403 4.41187Z" fill="currentColor" fill-rule="evenodd"></path>
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_6_543"><rect fill="white" height="48" width="48"></rect></clipPath>
+                    </defs>
+                </svg>
+            </div>
+            <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] uppercase">Inferno Coatings</h2>
+        </div>
+<!--        <div class="hidden md:flex flex-1 justify-end gap-8">-->
+<!--            <div class="flex items-center gap-9">-->
+<!--                <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#services">Services</a>-->
+<!--                <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#gallery">Gallery</a>-->
+<!--                <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#testimonials">Testimonials</a>-->
+<!--                <a class="text-white hover:text-primary transition-colors text-sm font-medium leading-normal" href="#contact">Contact</a>-->
+<!--            </div>-->
+            <button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary hover:bg-orange-600 transition-all text-white text-sm font-bold leading-normal tracking-[0.015em] shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_4px_6px_rgba(0,0,0,0.5)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_6px_12px_rgba(236,73,19,0.3)]">
+                <span class="truncate">Get a Quote</span>
+            </button>
+        </div>
+        <button class="md:hidden text-white">
+<!--            <span class="material-symbols-outlined">menu</span>-->
+        </button>
+    </div>
+</nav>
+<header class="relative w-full">
+    <div class="w-full flex justify-center">
+        <div class="w-full max-w-[1280px] px-4 md:px-10 py-5">
+            <div class="rounded-xl overflow-hidden relative min-h-[500px] md:min-h-[600px] flex flex-col items-start justify-end p-6 md:p-12 gap-6 group">
+                <div class="absolute inset-0 z-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Welder working on metal with bright sparks flying in dark workshop" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZLSlBqcq6LvwBjBa-Q0iPq8ROp8VaF-u38JDNhcYk961rpd6BZjyiC6tcCyUNFiARtUVAl3d9z8Pi5XbwBjDOJpwpmTWISjU4sWPR6_AZQsm96Y8gxpq7mRMq6JHnIx6FHCVCdxEm3-sxM9J4p5OQzw1EQNI4V5XlGdg4kZv-bXT-7ab-LSNiZIkamYR1dZttd01MY-yIOWJ_2Um9L-8KaGcQpUF25-kw0Q6TeeCru6BN_SZRH8Aig_4rGnriTxNkMqtNZ6dzT2M");'>
+                </div>
+                <div class="relative z-10 flex flex-col gap-4 max-w-3xl">
+                    <div class="flex items-center gap-2 text-primary uppercase font-bold tracking-wider text-sm">
+                        <span class="material-symbols-outlined text-lg">location_on</span>
+                        <span>Downtown Mesa, AZ</span>
+                    </div>
+                    <h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em]">
+                        Precision Metal.<br/>Built to Last.
+                    </h1>
+                    <p class="text-light-blue-text text-base md:text-lg font-normal leading-relaxed max-w-xl">
+                        Specializing in custom fabrication of Residential Gates, Haul Trailers, and industrial-grade Powder Coating.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mt-2">
+                        <button class="flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-orange-600 text-white text-base font-bold tracking-wide transition-all shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_8px_16px_rgba(0,0,0,0.5)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_12px_24px_rgba(236,73,19,0.4)]">
+                            Start Your Project
+                        </button>
+                        <button class="flex items-center justify-center rounded-lg h-12 px-8 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white text-base font-bold tracking-wide border border-white/20 transition-all shadow-[inset_0_1px_1px_rgba(255,255,255,0.1),0_8px_16px_rgba(0,0,0,0.5)]">
+                            View Gallery
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<section class="py-16 md:py-24 px-4 md:px-10 flex justify-center" id="services">
+    <div class="max-w-[1280px] w-full flex flex-col gap-12">
+        <div class="flex flex-col gap-4 max-w-[720px]">
+            <h2 class="text-white text-3xl md:text-5xl font-bold leading-tight">
+                Our Expertise
+            </h2>
+            <p class="text-light-blue-text text-lg">
+                From raw steel to the final finish, we handle every step of the fabrication process with intense attention to detail.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group flex flex-col gap-4 bg-dark-blue-2 border border-dark-blue-3 p-4 rounded-xl hover:border-primary/50 transition-colors">
+                <div class="w-full h-48 rounded-lg bg-cover bg-center overflow-hidden" data-alt="Modern black metal residential gate detail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAJKwPy-oPJ1IK2P6ENj9GiToryofvA_8Ia0i6FlYzoh2iQtK5OzppTmwpRgU7bYQmUVi6wxBQOxRjGrV1TT5nJe1lflfQ5Qq6dO6NEALqpX_VdonZ5jxYp4zHD2yIn6sGlHNQk6Cq8tBrS9aYJSJgxlfFYY2FatW5-uMe8wHKwmqCgg-SKm6P9ZgrkJ04gTQiwduQFK3sEU2uIuCPvesQRuOuoRwX_IHqtkLJSWRTE1EXegE6HjJINfIo8ONyM_HIzJtPlhU4jB4");'>
+                    <div class="w-full h-full bg-black/20 group-hover:bg-transparent transition-all"></div>
+                </div>
+                <div class="flex flex-col gap-2 px-2 pb-2">
+                    <div class="flex items-center gap-2 text-primary">
+                        <span class="material-symbols-outlined">gate</span>
+                        <h3 class="text-white text-xl font-bold">Residential Gates</h3>
+                    </div>
+                    <p class="text-lighter-blue-text text-sm leading-relaxed">
+                        Custom designed security and decorative gates tailored to your home's architecture. Automated entry systems and heavy-duty hinges included.
+                    </p>
+                </div>
+            </div>
+            <div class="group flex flex-col gap-4 bg-dark-blue-2 border border-dark-blue-3 p-4 rounded-xl hover:border-primary/50 transition-colors">
+                <div class="w-full h-48 rounded-lg bg-cover bg-center overflow-hidden" data-alt="Heavy duty trailer bed close up" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuChNYkieaF44EocJBiNFvWnvMD5bugJRTfoKhXTRuVsz8TOyaqWNgBroXa8Yt1keYRr7j1ufMpOLuR_2Gs8Hv67nJCme9qKfun47bc2MUcDTyk7z6D-cvx0Awhsk76qZ3SUZa5MJr0ErQz0YCuJyA_gDOStOuAEgVf7nUhYNmaVC620phpMs9fyhEkLXUibKKltihrX_LvADUK6s9y52ZSExNsxvtohaonQk9dQqadbQutjNjOkT3DUUuFO_SZIlsiCZ0w1LrrjgMc");'>
+                    <div class="w-full h-full bg-black/20 group-hover:bg-transparent transition-all"></div>
+                </div>
+                <div class="flex flex-col gap-2 px-2 pb-2">
+                    <div class="flex items-center gap-2 text-primary">
+                        <span class="material-symbols-outlined">local_shipping</span>
+                        <h3 class="text-white text-xl font-bold">Custom Haul Trailers</h3>
+                    </div>
+                    <p class="text-lighter-blue-text text-sm leading-relaxed">
+                        Fabrication, repair, and modification of heavy-duty haul trailers. We reinforce frames and build custom ramps for industrial loads.
+                    </p>
+                </div>
+            </div>
+            <div class="group flex flex-col gap-4 bg-dark-blue-2 border border-dark-blue-3 p-4 rounded-xl hover:border-primary/50 transition-colors">
+                <div class="w-full h-48 rounded-lg bg-cover bg-center overflow-hidden" data-alt="Red powder coated metal automotive part" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1d0Ek5L5O_r-auGylT0wWBRP5N0tWLdX9hbiPDoIe-i0_3SuJGcwK5x9Uy5Ic6YgqOuGpt2yxIbHKy8zUli_NTSJZjWMfFmanzgB6bqt_OG9RensqXsWwf5qrEWpA97W7SuhxzYPoxxNHWLW1UE_nLkNRQsalAnXtJaTlpAcn5sSLsspcmgJ0xHXJ3WZM_UBB8pgC7SnNNbSZuVRXAb7b7MX1IC4Yh-2H1qT7hF5QXTdKlpsx4lRiMeZpU8xu9--MVEcoNx36GTs");'>
+                    <div class="w-full h-full bg-black/20 group-hover:bg-transparent transition-all"></div>
+                </div>
+                <div class="flex flex-col gap-2 px-2 pb-2">
+                    <div class="flex items-center gap-2 text-primary">
+                        <span class="material-symbols-outlined">format_paint</span>
+                        <h3 class="text-white text-xl font-bold">Powder Coating</h3>
+                    </div>
+                    <p class="text-lighter-blue-text text-sm leading-relaxed">
+                        High-durability industrial finishes available in a spectrum of custom colors. Resistant to chips, scratches, and fading under Arizona sun.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-10 px-4 md:px-10 flex justify-center" id="gallery">
+    <div class="max-w-[1280px] w-full flex flex-col gap-8">
+        <div class="flex items-center justify-between border-b border-dark-blue-3 pb-6">
+            <h2 class="text-white text-3xl font-bold tracking-tight">Built by Inferno</h2>
+            <a class="text-primary hover:text-white transition-colors text-sm font-bold flex items-center gap-1" href="#">
+                View All Projects <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Welding torch creating bright sparks on steel" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAau_XbaK7wogAYA2BOmDRiqc1yJinnVQDeoisPPSUWnjTBmbd6RecQiOL98gRodyWwQMmp6BzaUtGYPo9JlXIkS315vsiCq7Wk3rsg7qjcdE5Hbce5nY0sNltveZvR-aSAqwZsTFSVrAHoPKY5GNsLp0hTpEdNFA6cSK5gXJACiZViAWarcn4MR3wjiQSLNnyI9XOs_XT6xW5XEnY97wcbNXSWIByVhIh7Pv8dL4Ws6W6dcNh5oAxzieuQ62ueJnERC-a5XjdfyaQ");'></div>
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Industrial metal pipes painted yellow" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDWId48kRoZzy2rIQmgBnrkksWMv2aujKFQ8BjE8L5hXE2MJ4F4mNfR9xBgIJVEaIlIZFBWqPVuGe3FsNlioaDAR5I74j0gPxylaMk7TzrwEXXDiyLNwfSIP85iFH-Mxv5ua6mIIM-EM2q8eCREoC6KK9D13duHXoqPAciJnum3dBkN3BIIjAHVdfAwbmyl1DWe1VhOiSGYOz34_1pQN7ycZf6DwCp-Xwaq2uvVUwqKr4cOl7bhX7TmqgJRFNUAjfUzqdajCYSgOR0");'></div>
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Detail of mechanical metal gears" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqtwYwXoKVfmLEYQJmCpuYx5h885FGwgREqMlW8rxCywTYKpJYfXX3k0dp5kbjAW_xd4RFWll5qb0KPT4RAQ_8a87Lx7QiUp-TCAftQ9jivF2u-m_QxNGrZA2BphI5XRmt7AVPGuR64054IELaeYbP1dm5auwShpMqJl3g6Gdwl8gPe5ehz0pUlUEY5euepJ-uH3nVBV4M-Sf9GxBAD66SiqvwJlVBsf-lmjEKJJBfChSi936s7gHCcnl3pXbpABF01DWyowFT8Kk");'></div>
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Sparks flying from angle grinder on metal" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgivPy419WY_EQvZa3Zzim3n35fDRqtJJ-1Yr-_0lfHtW-LtZZTwT_eta3IbWxlKs4A1PZcSsBK86TzSuj2hI4mbBpdVYX_P2G_an0a5OBa7svvfzA_XGWoW-KIt1BTcH35q3IbiSVrb73n7eEzh7RbreGCBIoanINoS0H6wIgR_CdaEepWm1xse8Df4lDE2vnK7t9BJr9bJhpde7DnL5yOLzvPTlcEeOmMVzCM_tyWBf2mTK4tldPQutVRKRG-Dtt97c6ADFKOxo");'></div>
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Black metal gate with intricate design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDjg5-tMs1AGSNTbW7OEKFG6MQOOIZUdpAms_x2gV1Pj7f0HCmNyjG6rPIsYKPpnMIVrn6LtHuPqKFObc8PIzeitljtwBxLgXmHw9Vt04a3o40zu0ukaxhW0wbrMqI40YMB-qKtIOfw7uO2Ao5S9IQIfLCso-CRlpW3xD0oHUpEkrgW9uW6d0h69-2Iz7mUf_jN4KRDjZ81oLpMIy35134lP3Jwxv2ea8mPbjTAdg1WkdccGAJF_1_nxEnNjt7dO9z_icSvWpYPkbM");'></div>
+            <div class="aspect-square rounded-lg bg-cover bg-center hover:opacity-90 transition-opacity cursor-pointer" data-alt="Workshop table with metal fabrication tools" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgOUNMKFodHsDPlwS3TKzzgdhns-NJAXYA7wwe8EGd7oFn9Os27n8Yp7Oh019jicWDA6YIHsLzhzchpRTWlrDnGzlMzm1GmaSl9BjrR9JT-PCbfT4j4uBAAOZ2Lr8LutYox6HKXaiOtb0dNW9IM2YjatK8Q2dWGGkGG9el_Naz0KaWTWFDdYBq19_VAY-3SzbTUuFTf_QbTrSlwSjJChxLvUlTZbc6-v8MVR1hj8rKAs_vToNTu8TVuk2gFzkDE4wPCGcvxr8EGJY");'></div>
+        </div>
+    </div>
+</section>
+<section class="py-20 px-4 md:px-10 flex justify-center" id="testimonials">
+    <div class="max-w-[1280px] w-full flex flex-col gap-10">
+        <div class="text-center max-w-2xl mx-auto">
+            <h2 class="text-white text-3xl font-bold mb-4">Trusted by Local Businesses</h2>
+            <p class="text-light-blue-text">Our reputation in Mesa is built on strength, precision, and delivering exactly what we promised.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-dark-blue-2 p-8 rounded-xl border border-dark-blue-3 flex flex-col gap-4">
+                <div class="flex text-primary">
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                </div>
+                <p class="text-light-gray-text italic">"The custom trailer they built for our landscaping crew is indestructible. The powder coating has held up perfectly against the rocks and debris."</p>
+                <div class="mt-auto pt-4 border-t border-dark-blue-3">
+                    <p class="text-white font-bold">Mike Stevenson</p>
+                    <p class="text-lighter-blue-text text-sm">Owner, Green Mesa Landscapes</p>
+                </div>
+            </div>
+            <div class="bg-dark-blue-2 p-8 rounded-xl border border-dark-blue-3 flex flex-col gap-4">
+                <div class="flex text-primary">
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                </div>
+                <p class="text-light-gray-text italic">"Inferno Coatings transformed our front entrance. The gate design was exactly what we pictured, and the installation was seamless."</p>
+                <div class="mt-auto pt-4 border-t border-dark-blue-3">
+                    <p class="text-white font-bold">Sarah &amp; David Chen</p>
+                    <p class="text-lighter-blue-text text-sm">Residential Client</p>
+                </div>
+            </div>
+            <div class="bg-dark-blue-2 p-8 rounded-xl border border-dark-blue-3 flex flex-col gap-4">
+                <div class="flex text-primary">
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star</span>
+                    <span class="material-symbols-outlined text-[20px] fill-current">star_half</span>
+                </div>
+                <p class="text-light-gray-text italic">"Fast turnaround on the powder coating parts for my restoration project. The finish is smooth as glass. Highly recommended."</p>
+                <div class="mt-auto pt-4 border-t border-dark-blue-3">
+                    <p class="text-white font-bold">Robert Fox</p>
+                    <p class="text-lighter-blue-text text-sm">Classic Car Enthusiast</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="bg-dark-blue-1 border-t border-dark-blue-3 pt-16 pb-10 px-4 md:px-10 flex justify-center" id="contact">
+    <div class="max-w-[1280px] w-full flex flex-col gap-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+            <div class="flex flex-col gap-8">
+                <div>
+                    <h2 class="text-3xl text-white font-bold mb-2">Visit the Shop</h2>
+                    <p class="text-light-blue-text">Stop by for a consultation or to drop off parts for coating.</p>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-dark-blue-2 p-3 rounded-lg text-primary">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold">Address</h3>
+                            <p class="text-light-blue-text">123 Industrial Blvd<br/>Downtown Mesa, AZ 85201</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-dark-blue-2 p-3 rounded-lg text-primary">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold">Phone</h3>
+                            <p class="text-light-blue-text">(480) 555-0199</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-dark-blue-2 p-3 rounded-lg text-primary">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold">Email</h3>
+                            <p class="text-light-blue-text">quotes@infernocoatings.com</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="w-full md:w-fit mt-4 flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-orange-600 text-white text-base font-bold transition-all shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_8px_16px_rgba(0,0,0,0.5)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_12px_24px_rgba(236,73,19,0.4)]">
+                    Get a Free Estimate
+                </button>
+            </div>
+            <div class="bg-dark-blue-2 rounded-xl border border-dark-blue-3 p-8 flex flex-col gap-6">
+                <div>
+                    <h3 class="text-white text-2xl font-bold">Contact Us</h3>
+                    <p class="text-light-blue-text mt-2 text-sm">Fill out the form below and we'll get back to you shortly.</p>
+                </div>
+                <form action="#" class="flex flex-col gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-light-blue-text mb-2" for="name">Name</label>
+                        <input class="w-full bg-dark-blue-1 border border-dark-blue-3 rounded-lg px-4 py-3 text-white placeholder-light-blue-text focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="name" name="name" placeholder="Your name" type="text"/>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-light-blue-text mb-2" for="email">Email</label>
+                        <input class="w-full bg-dark-blue-1 border border-dark-blue-3 rounded-lg px-4 py-3 text-white placeholder-light-blue-text focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="email" name="email" placeholder="your@email.com" type="email"/>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-light-blue-text mb-2" for="phone">Phone Number</label>
+                        <input class="w-full bg-dark-blue-1 border border-dark-blue-3 rounded-lg px-4 py-3 text-white placeholder-light-blue-text focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="phone" name="phone" placeholder="(555) 000-0000" type="tel"/>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-light-blue-text mb-2" for="message">Message</label>
+                        <textarea class="w-full bg-dark-blue-1 border border-dark-blue-3 rounded-lg px-4 py-3 text-white placeholder-light-blue-text focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors resize-none" id="message" name="message" placeholder="How can we help?" rows="4"></textarea>
+                    </div>
+                    <button class="mt-2 w-full flex items-center justify-center rounded-lg h-12 bg-primary hover:bg-orange-600 text-white text-base font-bold transition-all shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_8px_16px_rgba(0,0,0,0.5)] hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.25),0_12px_24px_rgba(236,73,19,0.4)]" type="submit">
+                        Submit
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="border-t border-dark-blue-3 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-light-blue-text text-sm">© 2024 Inferno Coatings. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a class="text-light-blue-text hover:text-white transition-colors text-sm" href="#">Privacy Policy</a>
+                <a class="text-light-blue-text hover:text-white transition-colors text-sm" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body></html>
